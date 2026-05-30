@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+:root {
+  --color-primary-dark: #1a2f23;
+  --color-primary: #2d5a3d;
+  --color-primary-light: #a8c5a0;
+  --color-cream: #f5f0e8;
+  --color-cream-light: #fafaf7;
+  --color-text-light: #c8dfc0;
+  --color-gold: #fbbf24;
+}
+
+body {
+  font-family: 'Georgia', 'Times New Roman', serif;
+  background: linear-gradient(135deg, var(--color-cream-light) 0%, var(--color-cream) 100%);
+  min-height: 100vh;
+  margin: 0;
+}
+
+* {
+  box-sizing: border-box;
+}
